@@ -465,6 +465,7 @@ evidence completeness.
   Safe reinforcement-learning environments and evaluation tools.
 - [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) -
   Vendor-neutral telemetry collector for traces, metrics, and logs.
+- [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency Rust neuro-symbolic safety-envelope constraint verifier (288.9 ns/op) with C-ABI FFI and ROS 2 bindings for real-time embodied AI safety boundaries.
 
 ## Curation notes
 
